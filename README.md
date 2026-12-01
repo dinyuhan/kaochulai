@@ -8,7 +8,7 @@
 
 👉 **[下載最新版](https://github.com/dinyuhan/kaochulai/releases/latest)**
 
-在 Releases 頁面下載 `拷出來.zip`（在 Assets 底下）。這裡是唯一的官方下載點。
+在 Releases 頁面的 Assets 底下，下載 `kaochulai-版本號-mac.zip`。這裡是唯一的官方下載點。
 
 - 系統需求：macOS 14 Sonoma 以上
 - 支援 Apple Silicon（M 系列）與 Intel Mac
